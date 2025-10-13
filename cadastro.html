@@ -7,25 +7,38 @@
 </head>
 <body>
      <form ACTION="arquivo.php" method="post">
-        
+
         <label for="nome">Nome:</label>
-         <input id="nome" placeholder="Insira seu nome completo">
+         <input id="nome" placeholder="Insira seu nome completo" required>
+
      <br> 
-       <label id="email" for=" e-mail">E-mail:</label>
-         <input id=" e-mail" placeholder="digite o seu e-mail">
+       <label for="email">E-mail:</label>
+       <input id="email" type="email" placeholder="digite o seu e-mail" required>
+
      <br>  
      
-     <label for="cpf">CPF:</label>
-         <input id="cpf" placeholder="insira seu cpf">
+        <label for="cpf">CPF:</label>
+        <input id="cpf" placeholder="insira seu cpf" required>
+
      <br>  
-     <label for="telefone">Telefone:</label>
-         <input id="telefone" placeholder="Telefone">
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" placeholder="(11) 91234-5678" required>
+
      <br>         
+        <label for="data">Data de nascimento:</label>
+        <input type="date" id="data" placeholder="Data" required>
 
+    <br>         
+        <label for="endereço">Endereço:</label>
+        <input id="endereço" placeholder="Endereço" required> 
 
+     <br>         
+        <label for="CEP">CEP:</label>
+        <input id="CEP" placeholder="CEP DA RUA" required>
 
-
-
+     <br>         
+        <label for="Cidade e Estado">Cidade e Estado:</label>
+        <input id="Cidade e Estado" placeholder="Cidade e Estado" required>              
      <br>
        <input type="submit" value="Enviar">
      </form><br>
